@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ro">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pagină personală – Sician Diana</title>
+    <meta name="description" content="Pagină personală – Sician Diana: About, Projects, Cursuri, Contact." />
+    <style>
+        :root {
+            --bg: #0b0c10;
+            --surface: #111318;
+            --text: #eaeef3;
+            --muted: #b9c1cb;
+            --brand: #5aa5ff;
+            --brand-2: #7cd1ff;
+            --border: #222732;
+            --radius: 14px;
+            --radius-sm: 10px;
+            --maxw: 1080px;
+        }
+        body {
+            margin: 0;
+            font-family: system-ui, sans-serif;
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.6;
+        }
+        header {
+            background: var(--surface);
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+            position: sticky; top: 0;
+        }
+        header a { color: var(--text); text-decoration: none; margin: 0 .5rem; }
+        main { max-width: var(--maxw); margin: auto; padding: 2rem; }
+        section { margin-bottom: 3rem; }
+        h1, h2 { color: var(--brand-2); }
+        .hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 2rem; }
+        .hero img { width: 100%; border-radius: var(--radius); border: 1px solid var(--border); }
+        .table-container { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+        th, td { border: 1px solid var(--border); padding: .75rem; text-align: left; }
+        th { background: var(--brand); color: #fff; }
+        tr:nth-child(even) { background: var(--surface); }
+        .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+        .project-card { background: var(--surface); border: 1px solid var(--border); padding: 1rem; border-radius: var(--radius); }
+        .project-card h3 { margin-top: 0; color: var(--brand-2); }
+        footer { text-align: center; padding: 1rem; border-top: 1px solid var(--border); color: var(--muted); }
+    </style>
+</head>
+<body>
+<header>
+    <div><strong>Sician Diana</strong></div>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#courses">Cursuri</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="about">
+        <div>
+            <h1>Bun venit! Sunt Sician Diana</h1>
+            <p>Îmi place să învăț constant și să îmi dezvolt abilitățile prin cursuri online și proiecte practice. Am o pasiune pentru programare, inteligență artificială și dezvoltarea de aplicații web moderne.</p>
+        </div>
+        <img src="poza2.jpg" alt="Fotografie Sician Diana" />
+    </section>
+
+    <section id="projects">
+        <h2>Proiecte</h2>
+        <p>Am dezvoltat mai multe aplicații practice pentru a-mi îmbunătăți abilitățile de programare. Iată câteva dintre ele:</p>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Snake Game</h3>
+                <p>Un joc clasic Snake creat în Python folosind biblioteca Turtle. Jucătorul controlează șarpele și colectează mâncarea pentru a crește în dimensiune.</p>
+            </div>
+            <div class="project-card">
+                <h3>Dicționar Englez</h3>
+                <p>O aplicație Python care caută definiții ale cuvintelor în limba engleză folosind un fișier JSON de date și oferă sugestii pentru cuvinte similare.</p>
+            </div>
+            <div class="project-card">
+                <h3>Aplicație de gestionat parole</h3>
+                <p>Un manager de parole scris în Python, cu interfață grafică Tkinter. Permite salvarea și generarea de parole sigure pentru diverse conturi.</p>
+            </div>
+            <div class="project-card">
+                <h3>Pomodoro App</h3>
+                <p>O aplicație care implementează metoda Pomodoro pentru managementul timpului, creată în Python cu Tkinter, oferind cronometru și notificări vizuale.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses">
+        <h2>Cursuri finalizate</h2>
+        <p>Majoritatea cursurilor le-am urmat pe platforma <strong>Udemy</strong>, unde am descoperit o mulțime de informații utile și aplicabile în domeniul informaticii.</p>
+        <div class="table-container">
+            <table>
+                <thead>
+                <tr>
+                    <th>Nr.</th>
+                    <th>Denumirea cursului</th>
+                    <th>Domeniu</th>
+                    <th>Platformă</th>
+                    <th>Status</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr><td>1</td><td>Complete Data Science, Machine Learning, DL, NLP Bootcamp</td><td>Data Science / Machine Learning</td><td>Udemy</td><td>Finalizat</td></tr>
+                <tr><td>2</td><td>Data Structures and Algorithms in C for Beginners</td><td>Programare în C / Algoritmică</td><td>Udemy</td><td>Finalizat</td></tr>
+                <tr><td>3</td><td>Data Structures and Algorithms in C (DSA)</td><td>Algoritmică / Structuri de date</td><td>Udemy</td><td>Finalizat</td></tr>
+                <tr><td>4</td><td>Intro to Large Language Models (LLMs)</td><td>Inteligență Artificială / NLP</td><td>Udemy</td><td>Finalizat</td></tr>
+                <tr><td>5</td><td>Java - Object Oriented Programming (For Absolute Beginners)</td><td>Programare Java / OOP</td><td>Udemy</td><td>Finalizat</td></tr>
+                <tr><td>6</td><td>Learn Python Programming - Beginner to Master</td><td>Programare Python</td><td>Udemy</td><td>Finalizat</td></tr>
+                <tr><td>7</td><td>Python for Data Science and Machine Learning Bootcamp</td><td>Data Science / Machine Learning</td><td>Udemy</td><td>Finalizat</td></tr>
+                <tr><td>8</td><td>The Complete Python Pro Bootcamp</td><td>Programare Python / Proiecte practice</td><td>Udemy</td><td>Finalizat</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Pentru colaborări sau întrebări, mă poți contacta prin:</p>
+        <ul>
+            <li>Email: <a href="mailto:siciandiana15@gmail.com">siciandiana15@gmail.com</a></li>
+            <li>LinkedIn: <a href="https://www.linkedin.com/in/diana-sician-94989a31a" target="_blank">Profilul meu LinkedIn</a></li>
+        </ul>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; <span id="y"></span> Sician Diana — Toate drepturile rezervate.</p>
+</footer>
+
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
